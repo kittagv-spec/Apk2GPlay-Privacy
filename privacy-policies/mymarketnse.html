@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy - MyMarketScene</title>
+  <style>
+    body { font-family: sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #1a1a1a; }
+    h1, h2, h3 { color: #1a1a1a; }
+    ul { padding-left: 1.5rem; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy - MyMarketScene</h1>
+  <p><strong>Last updated:</strong> December 26, 2026</p>
+
+  <h2>1. Introduction</h2>
+  <p>MyMarketScene ("the App") is an Android application for tracking NSE India market trends, portfolios, and F&amp;O data. This policy describes what information the App accesses, collects, stores, and shares.</p>
+
+  <h2>2. Information the App Collects</h2>
+  <h3>2.1 Account information</h3>
+  <p>The App uses Google Sign-In (Firebase Authentication). When you sign in, the App receives your Google account name and email address to identify your account and sync your data.</p>
+  <h3>2.2 Portfolio and watchlist data</h3>
+  <p>Stocks you add to your portfolio, watchlist, and price/RSI alerts are stored in Google Cloud Firestore under your user account. This includes share quantities, buy prices, entry notes, and alert rules.</p>
+  <h3>2.3 Device and notification data</h3>
+  <p>The App requests the POST_NOTIFICATIONS permission to deliver triggered price/RSI alerts. No other device data is collected.</p>
+
+  <h2>3. Information the App Does NOT Collect</h2>
+  <ul>
+    <li>No location data.</li>
+    <li>No contacts, camera, or microphone data.</li>
+    <li>No payment or financial account details (the App does not execute trades).</li>
+    <li>No analytics or advertising identifiers.</li>
+    <li>No crash reporting telemetry beyond Firebase defaults.</li>
+  </ul>
+
+  <h2>4. Third-Party Services</h2>
+  <p>The App uses the following third-party services:</p>
+  <ul>
+    <li>Firebase Authentication and Cloud Firestore (Google) - account sign-in and cloud sync.</li>
+    <li>NSE India and Yahoo Finance public market endpoints - live market quotes and data.</li>
+  </ul>
+  <p>Market data requests do not include personal information.</p>
+
+  <h2>5. Data Sharing</h2>
+  <p>The App does not sell or share your personal data with third parties. Your portfolio and watchlist data is stored in your own Firebase account and is not accessible to other users.</p>
+
+  <h2>6. Data Retention and Deletion</h2>
+  <p>Your data remains in your Firebase account until you delete it. You can remove individual holdings, watchlist items, and alerts in the App. Uninstalling the App does not delete your cloud data; contact the developer to request deletion of your Firestore data.</p>
+
+  <h2>7. Security</h2>
+  <p>Data is transmitted over HTTPS. Firestore security rules restrict access to the signed-in user's own data.</p>
+
+  <h2>8. Children's Privacy</h2>
+  <p>The App is not directed at children under 13.</p>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>This policy may be updated. Changes will be reflected in the App's version update.</p>
+
+  <h2>10. Contact</h2>
+  <p>For questions about this privacy policy, contact the developer through the GitHub repository.</p>
+</body>
+</html>
