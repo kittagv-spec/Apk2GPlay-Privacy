@@ -12,10 +12,10 @@
 </head>
 <body>
   <h1>Privacy Policy - MyMarketScene</h1>
-  <p><strong>Last updated:</strong> December 26, 2026</p>
+  <p><strong>Last updated:</strong> December 30, 2026</p>
 
   <h2>1. Introduction</h2>
-  <p>MyMarketScene ("the App") is an Android application for tracking NSE India market trends, portfolios, and F&amp;O data. This policy describes what information the App accesses, collects, stores, and shares.</p>
+  <p>MyMarketScene ("the App") is an Android application for tracking NSE India market trends, portfolios, and F&amp;O data. This policy describes what information the App accesses, collects, stores, and shares. The App is free and shows one banner ad supplied by Google AdMob.</p>
 
   <h2>2. Information the App Collects</h2>
   <h3>2.1 Account information</h3>
@@ -23,14 +23,14 @@
   <h3>2.2 Portfolio and watchlist data</h3>
   <p>Stocks you add to your portfolio, watchlist, and price/RSI alerts are stored in Google Cloud Firestore under your user account. This includes share quantities, buy prices, entry notes, and alert rules.</p>
   <h3>2.3 Device and notification data</h3>
-  <p>The App requests the POST_NOTIFICATIONS permission to deliver triggered price/RSI alerts. No other device data is collected.</p>
+  <p>The App requests the POST_NOTIFICATIONS permission to deliver triggered price/RSI alerts. No other device data is collected by the App itself.</p>
 
   <h2>3. Information the App Does NOT Collect</h2>
   <ul>
-    <li>No location data.</li>
+    <li>No location data collected by the App (ad requests may derive approximate location from IP, see Advertising).</li>
     <li>No contacts, camera, or microphone data.</li>
     <li>No payment or financial account details (the App does not execute trades).</li>
-    <li>No analytics or advertising identifiers.</li>
+    <li>No analytics SDK of the App's own.</li>
     <li>No crash reporting telemetry beyond Firebase defaults.</li>
   </ul>
 
@@ -38,26 +38,32 @@
   <p>The App uses the following third-party services:</p>
   <ul>
     <li>Firebase Authentication and Cloud Firestore (Google) - account sign-in and cloud sync.</li>
+    <li>Google AdMob (Google) - banner advertising, see Advertising below.</li>
     <li>NSE India and Yahoo Finance public market endpoints - live market quotes and data.</li>
   </ul>
   <p>Market data requests do not include personal information.</p>
 
-  <h2>5. Data Sharing</h2>
-  <p>The App does not sell or share your personal data with third parties. Your portfolio and watchlist data is stored in your own Firebase account and is not accessible to other users.</p>
+  <h2>5. Advertising</h2>
+  <p>The App shows one banner ad from Google AdMob (Google LLC). To load and measure ads, the Google Mobile Ads SDK can collect and share with Google: your advertising ID and other device identifiers, approximate location derived from your IP address, and data about ad views and clicks. Google uses this data for advertising (personalised where you consent) and measurement.</p>
+  <p>Your portfolio, watchlist, alerts, and account data are not sent to the ad provider.</p>
+  <p>You can turn off personalised ads and reset or delete your advertising ID in your Google and Android ads settings. Where the law requires it (for example in the EEA and UK), the App shows a consent form before it loads ads. See Google's privacy policy (https://policies.google.com/privacy) and how Google uses data (https://policies.google.com/technologies/partner-sites).</p>
 
-  <h2>6. Data Retention and Deletion</h2>
+  <h2>6. Data Sharing</h2>
+  <p>The App does not sell your personal data. Your portfolio and watchlist data is stored in your own Firebase account and is not accessible to other users or to the ad provider. Ad-related data is shared with Google AdMob as described above.</p>
+
+  <h2>7. Data Retention and Deletion</h2>
   <p>Your data remains in your Firebase account until you delete it. You can remove individual holdings, watchlist items, and alerts in the App. Uninstalling the App does not delete your cloud data; contact the developer to request deletion of your Firestore data.</p>
 
-  <h2>7. Security</h2>
+  <h2>8. Security</h2>
   <p>Data is transmitted over HTTPS. Firestore security rules restrict access to the signed-in user's own data.</p>
 
-  <h2>8. Children's Privacy</h2>
+  <h2>9. Children's Privacy</h2>
   <p>The App is not directed at children under 13.</p>
 
-  <h2>9. Changes to This Policy</h2>
+  <h2>10. Changes to This Policy</h2>
   <p>This policy may be updated. Changes will be reflected in the App's version update.</p>
 
-  <h2>10. Contact</h2>
+  <h2>11. Contact</h2>
   <p>For questions about this privacy policy, contact the developer through the GitHub repository.</p>
 </body>
 </html>
